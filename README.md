@@ -1,4 +1,4 @@
-# AWS Enterprise RAG - Production Implementation
+# AWS Enterprise RAG - Build Log
 
 Hands-on, step-by-step build of a **production-grade Retrieval-Augmented Generation (RAG)** application on AWS using **Amazon Bedrock Knowledge Bases**, from architecture through console implementation, LLMOps, AI FinOps, Terraform and CI/CD.
 
